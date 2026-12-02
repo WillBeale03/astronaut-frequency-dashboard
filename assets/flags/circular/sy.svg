@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<defs><clipPath id="circle"><circle cx="40" cy="40" r="37"/></clipPath></defs>
+<image x="3" y="3" width="74" height="74" preserveAspectRatio="none" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAALVBMVEX///8Aej0AAADOESZAm21AQEDXPU7ojZf64+b31tr98/TqmaLeYW/tp6/ke4eNSid0AAAAi0lEQVRIx2MQJBIwjCocVTiYFLoQCRhoCDgn4GMhAfYCfCwkwJaAj4UEJlvgYyGBYnN8LBjgNQaDC9hZyKANJJaBi4UMHhsb2+FmIXva2DgBNwsJNBsbW+BmIYHN5sXWuFlIIG0CZxpuFgJwnGJgWLMAFwsJcIGIBbhYJIFQIgGDEpFgVOGowsGkEADVYM8oztYKiwAAAABJRU5ErkJggg==" clip-path="url(#circle)"/>
+<circle cx="40" cy="40" r="37" fill="none" stroke="#ffffff" stroke-width="2"/>
+</svg>
